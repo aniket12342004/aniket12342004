@@ -19,7 +19,7 @@ Full-stack housing society platform built by our C-DAC team with React, Spring B
 Predictive-maintenance simulation for a motorised scissor jack using Python, FastAPI, Scikit-learn, Spring Boot, and React, with ML-based motor fault detection on simulated telemetry.
 
 ### [CiteGuard - Document & Log Triage](https://github.com/aniket12342004/citeguard-doc-triage)
-Cited document and log Q&A with hybrid BM25 + TF-IDF retrieval, page/line citations, abstention on low confidence, and an automated eval benchmark (citation and refusal accuracy). Python, Streamlit, PyMuPDF, Pydantic.
+Cited document and log Q&A with hybrid BM25 + TF-IDF retrieval, page/line citations, abstention on low confidence, and an automated eval benchmark (citation and refusal accuracy). Python, Streamlit, PyMuPDF, Pydantic. Live demo: https://citeguard-doc-triage-tzw4q7st2tmdysjeludiam.streamlit.app/
 
 ## Tech Stack
 
