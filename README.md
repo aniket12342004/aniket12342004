@@ -2,7 +2,7 @@
 
 Mechanical Engineering graduate + C-DAC PGCP-AC (Advanced Computing), based in Pune. I build backend and AI-powered applications with Java, Python, Spring Boot, and React.
 
-**Looking for:** Software Developer / Applied AI / GenAI Backend fresher roles in Pune, Mumbai, or Remote (India).
+
 
 ## Featured Project
 
