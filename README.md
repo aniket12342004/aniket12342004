@@ -15,8 +15,8 @@ Full-stack housing society platform built by our C-DAC team with React, Spring B
 - REST endpoints and database relations in the team codebase
 - Frontend updates for raising and reviewing complaints, plus a unit test for the AI analysis service
 
-### AI-Powered Smart Scissor Jack
-Mechanical + AI system using Python, FastAPI, Scikit-learn, Spring Boot, and React, with ML-based motor fault detection.
+### [AI-Powered Smart Scissor Jack](https://github.com/aniket12342004/ai-smart-scissor-jack)
+Predictive-maintenance simulation for a motorised scissor jack using Python, FastAPI, Scikit-learn, Spring Boot, and React, with ML-based motor fault detection on simulated telemetry.
 
 ## Tech Stack
 
