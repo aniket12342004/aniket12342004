@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Aniket Salunkhe
 
-<!--
-**aniket12342004/aniket12342004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical Engineering graduate + C-DAC PGCP-AC (Advanced Computing), based in Pune. I build backend and AI-powered applications with Java, Python, Spring Boot, and React.
 
-Here are some ideas to get you started:
+**Looking for:** Software Developer / Applied AI / GenAI Backend fresher roles in Pune, Mumbai, or Remote (India).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+
+### [Society Management System](https://github.com/CDAC-Project20/Society-Management-System)
+Full-stack housing society platform built by our C-DAC team with React, Spring Boot microservices, Express, and MySQL.
+
+**My contribution:**
+- Backend login flow (`POST /api/auth/login`) with BCrypt password verification, inactive-account rejection, and role resolution
+- AI-powered complaint analysis using Spring AI + Google Gemini, grounded with a lightweight in-memory RAG retriever over society bylaw/SLA rules, with validation against real complaint IDs
+- REST endpoints and database relations in the team codebase
+- Frontend updates for raising and reviewing complaints, plus a unit test for the AI analysis service
+
+### AI-Powered Smart Scissor Jack
+Mechanical + AI system using Python, FastAPI, Scikit-learn, Spring Boot, and React, with ML-based motor fault detection.
+
+## Tech Stack
+
+- **Languages:** Java, Python, SQL, JavaScript, C#, C/C++
+- **Backend:** Spring Boot, Spring Data JPA, Spring AI, FastAPI, REST APIs
+- **Frontend:** React, HTML, CSS
+- **Database:** MySQL
+- **AI/ML:** Generative AI, Scikit-learn, Pandas, NumPy
+- **Tools:** Git, GitHub, AutoCAD, Power BI, MATLAB
+
+## Background
+
+- Software & Automation Intern at Scantech Automation — CNC/VMC industrial software, G-code/M-code, testing and validation
+- B.E. Mechanical Engineering, Sinhgad College of Engineering, SPPU
+- C-DAC PGCP-AC with GenAI certification
+
+## Connect
+
+- LinkedIn: https://linkedin.com/in/aniket-salunkhe-681a7838a
+- GitHub: https://github.com/aniket12342004
