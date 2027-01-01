@@ -5,7 +5,14 @@ Mechanical Engineering graduate + C-DAC PGCP-AC (Advanced Computing), based in P
 ## Featured Projects
 
 ### [Tactical Telemetry Engine](https://github.com/aniket12342004/tactical-telemetry-engine)
-Physics-aware cross-language drone telemetry engine with kinematic dead reckoning, binary UDP, fault injection and Java ground station.
+
+Drones that stream position at a fixed rate waste bandwidth and still look jumpy when packets are lost. This project replaces fixed-rate streaming with physics: both ends predict the drone's motion and only communicate when reality disagrees with the prediction.
+
+- **Python edge node:** simulates 3D flight at 50 Hz with kinematic dead reckoning, sending a compact 52-byte binary UDP packet only when the predicted position drifts beyond a 0.5 m threshold (plus a periodic heartbeat), instead of streaming every tick.
+- **"Bad Radio" link proxy:** fault injection between the two ends — 40% packet loss, 50-250 ms jitter, and out-of-order delivery — so the system is tested against a realistic degraded link, not a perfect one.
+- **Java ground station:** decodes packets with `ByteBuffer`, tracks drones in a `ConcurrentHashMap`, drops stale/out-of-sequence packets, compensates for network lag, blends corrections into the predicted track instead of snapping, and raises geofence and link-loss alerts.
+
+**Benchmark:** 99.33% bandwidth saved (988 bytes sent vs 147,000 bytes for fixed-rate streaming), 1.11 m mean tracking error, and 47 µs p50 packet processing on the ground station. This is a simulation with fault injection, not real flight hardware.
 
 ### [Society Management System](https://github.com/CDAC-Project20/Society-Management-System)
 Full-stack housing society platform built by our C-DAC team with React, Spring Boot microservices, Express, and MySQL.
