@@ -2,9 +2,10 @@
 
 Mechanical Engineering graduate + C-DAC PGCP-AC (Advanced Computing), based in Pune. I build backend and AI-powered applications with Java, Python, Spring Boot, and React.
 
+## Featured Projects
 
-
-## Featured Project
+### [Tactical Telemetry Engine](https://github.com/aniket12342004/tactical-telemetry-engine)
+Physics-aware cross-language drone telemetry engine with kinematic dead reckoning, binary UDP, fault injection and Java ground station.
 
 ### [Society Management System](https://github.com/CDAC-Project20/Society-Management-System)
 Full-stack housing society platform built by our C-DAC team with React, Spring Boot microservices, Express, and MySQL.
@@ -15,11 +16,11 @@ Full-stack housing society platform built by our C-DAC team with React, Spring B
 - REST endpoints and database relations in the team codebase
 - Frontend updates for raising and reviewing complaints, plus a unit test for the AI analysis service
 
-### [AI-Powered Smart Scissor Jack](https://github.com/aniket12342004/ai-smart-scissor-jack)
-Predictive-maintenance simulation for a motorised scissor jack using Python, FastAPI, Scikit-learn, Spring Boot, and React, with ML-based motor fault detection on simulated telemetry.
-
 ### [CiteGuard - Document & Log Triage](https://github.com/aniket12342004/citeguard-doc-triage)
 Cited document and log Q&A with hybrid BM25 + TF-IDF retrieval, page/line citations, abstention on low confidence, and an automated eval benchmark (citation and refusal accuracy). Python, Streamlit, PyMuPDF, Pydantic. Live demo: https://citeguard-doc-triage-tzw4q7st2tmdysjeludiam.streamlit.app/
+
+### [AI-Powered Smart Scissor Jack](https://github.com/aniket12342004/ai-smart-scissor-jack)
+Predictive-maintenance simulation for a motorised scissor jack using Python, FastAPI, Scikit-learn, Spring Boot, and React, with ML-based motor fault detection on simulated telemetry.
 
 ## Tech Stack
 
