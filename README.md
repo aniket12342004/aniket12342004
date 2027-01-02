@@ -6,7 +6,7 @@ Mechanical Engineering graduate + C-DAC PGCP-AC (Advanced Computing), based in P
 
 ### [Tactical Telemetry Engine](https://github.com/aniket12342004/tactical-telemetry-engine)
 
-video link - https://github.com/aniket12342004
+video link - https://youtu.be/kpf_QNHxfTY
 
 Drones that stream position at a fixed rate waste bandwidth and still look jumpy when packets are lost. This project replaces fixed-rate streaming with physics: both ends predict the drone's motion and only communicate when reality disagrees with the prediction.
 
