@@ -6,6 +6,8 @@ Mechanical Engineering graduate + C-DAC PGCP-AC (Advanced Computing), based in P
 
 ### [Tactical Telemetry Engine](https://github.com/aniket12342004/tactical-telemetry-engine)
 
+video link - https://github.com/aniket12342004
+
 Drones that stream position at a fixed rate waste bandwidth and still look jumpy when packets are lost. This project replaces fixed-rate streaming with physics: both ends predict the drone's motion and only communicate when reality disagrees with the prediction.
 
 - **Python edge node:** simulates 3D flight at 50 Hz with kinematic dead reckoning, sending a compact 52-byte binary UDP packet only when the predicted position drifts beyond a 0.5 m threshold (plus a periodic heartbeat), instead of streaming every tick.
